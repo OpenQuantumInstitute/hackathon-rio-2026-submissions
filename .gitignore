@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Environment and secrets
+.env
+*.key
+qiskit-ibm.json
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+
+# Large data: link to datasets instead of committing them
+*.tif
+*.tiff
+*.zip
+*.h5
+*.npz
