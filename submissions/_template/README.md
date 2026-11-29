@@ -17,7 +17,6 @@ pip install -r requirements.txt   # pin versions: qiskit==1.2.4, not just qiskit
 python main.py
 ```
 
-**Expected runtime:** <e.g. ~5 min on a laptop>
 **Expected output:** <e.g. prints the selected cells and the objective value; saves figures to results/>
 
 ## Files
